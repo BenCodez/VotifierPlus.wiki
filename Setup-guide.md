@@ -3,6 +3,7 @@
 3. If using VotingPlugin, follow VotingPlugin guides for any proxy/rewards setups. Otherwise setup forwarding of votes in VotifierPlus
 
 Other guides:  
+https://mintservers.com/knowledgebase/set-up-votifier-on-minecraft-server  
 https://snownode.com/clients/knowledgebase/37/How-to-Set-Up-Votifier-.html  
 https://scalacube.com/help/gameservers/minecraft/how-to-setup-minecraft-votifier  
 https://help.pebblehost.com/en/minecraft/how-to-setup-votifier  
